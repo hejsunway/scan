@@ -1,0 +1,7 @@
+{
+  "name": "NutriScan AI",
+  "description": "An AI-powered food scanner that analyzes meals in 360-degree video to provide personalized caloric estimation and dietary advice based on your health profile.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
